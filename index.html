@@ -15,5 +15,14 @@
 <section class="page" id="historial"><div class="toolbar"><div class="search"><span>⌕</span><input id="historySearch" placeholder="Buscar venta o producto..." oninput="renderHistory()"></div><button class="btn secondary" onclick="exportSales()">Descargar reporte</button><button class="btn secondary" onclick="backupData()">Crear respaldo</button><label class="btn secondary filebtn">Restaurar respaldo<input type="file" accept="application/json,.json" onchange="restoreData(event)"></label><span class="sub right" id="historyCount"></span></div><div class="panel"><table class="recent" style="width:100%"><thead><tr><th>FECHA Y HORA</th><th>DETALLE</th><th>PAGO</th><th>TOTAL</th><th>GANANCIA</th><th></th></tr></thead><tbody id="history"></tbody></table></div></section>
 </main></div>
 <div class="modalback" id="modal"><div class="modal"><h2 id="modalTitle">Agregar producto</h2><div class="field"><label>Nombre del producto</label><input id="pName" placeholder="Ej. Manzanilla seca"></div><div class="fieldrow"><div class="field"><label>Categoría</label><input id="pCategory" placeholder="Hierbas"></div><div class="field"><label>Ícono / emoji</label><input id="pEmoji" placeholder="🌼" maxlength="4"></div></div><div class="fieldrow"><div class="field"><label>Precio (S/)</label><input id="pPrice" type="number" min="0" step="0.10" placeholder="0.00"></div><div class="field"><label>Stock inicial</label><input id="pStock" type="number" min="0" step="1" placeholder="0"></div></div><div class="modalactions"><button class="btn secondary" onclick="closeModal()">Cancelar</button><button class="btn" onclick="saveProduct()">Guardar producto</button></div></div></div><div class="toast" id="toast"></div>
+<script src="almacenamiento.js"></script>
 <script src="app.js"></script>
-<script src="mejoras.js"></script></body></html>
+<script src="dashboard.js"></script>
+<script src="crud-productos.js"></script>
+<script src="crud-ventas.js"></script>
+<script src="reportes.js"></script>
+<script src="mejoras-productos.js"></script>
+<script src="mejoras-ventas.js"></script>
+<script src="mejoras-reportes.js"></script>
+<script src="iniciar.js"></script></body></html>
+
