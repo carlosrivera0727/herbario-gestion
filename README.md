@@ -37,3 +37,7 @@ Descarga el repositorio como ZIP, descomprímelo y abre `index.html`. Mantén lo
 ## Datos locales
 
 Los productos y ventas se guardan en el almacenamiento local del navegador del dispositivo donde se usa la aplicación. No se sincronizan entre dispositivos. Usa **Crear respaldo** periódicamente y guarda el archivo fuera del navegador. Los costos de productos de muestra son estimados: edítalos antes de tomar decisiones usando las ganancias.
+
+## Nube y despliegue
+
+Consulta [DEPLOY-VERCEL-SUPABASE.md](DEPLOY-VERCEL-SUPABASE.md) para conectar Supabase y desplegar en Vercel. Ejecuta [supabase-schema.sql](supabase-schema.sql) en el SQL Editor de Supabase antes de iniciar sesión en la versión publicada.
